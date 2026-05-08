@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --lingo-green: oklch(0.73 0.20 142);
+  --lingo-green-shadow: oklch(0.55 0.17 142);
+  --lingo-blue: oklch(0.70 0.16 235);
+  --lingo-blue-shadow: oklch(0.54 0.14 235);
+  --lingo-yellow: oklch(0.87 0.17 88);
+  --lingo-orange: oklch(0.76 0.18 55);
+  --lingo-red: oklch(0.66 0.21 27);
+  --lingo-purple: oklch(0.65 0.18 300);
+  --lingo-mint: oklch(0.92 0.08 160);
+  --lingo-ink: oklch(0.25 0.03 250);
+  --lingo-muted: oklch(0.66 0.03 250);
+  --lingo-surface: oklch(1 0 0);
+  --lingo-soft: oklch(0.97 0.02 150);
+  --lingo-border: oklch(0.89 0.02 250);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}

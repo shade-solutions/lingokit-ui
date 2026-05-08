@@ -1,0 +1,55 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lingo-hearts",
+  "type": "registry:ui",
+  "title": "Lingo Hearts",
+  "description": "Mistake/life indicator for learning flows.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/lingo-hearts.tsx",
+      "type": "registry:ui",
+      "target": "@ui/lingo-hearts.tsx",
+      "content": "import * as React from \"react\"\nimport { Heart } from \"lucide-react\"\n\nimport { cn } from \"@/lib/utils\"\n\nexport interface LingoHeartsProps extends React.HTMLAttributes<HTMLDivElement> {\n  current: number\n  total?: number\n  compact?: boolean\n}\n\nfunction LingoHearts({ current, total = 5, compact = false, className, ...props }: LingoHeartsProps) {\n  const safeTotal = Math.max(total, 0)\n  const safeCurrent = Math.min(Math.max(current, 0), safeTotal)\n\n  return (\n    <div\n      aria-label={`${safeCurrent} of ${safeTotal} hearts remaining`}\n      className={cn(\"inline-flex items-center gap-1.5 rounded-full border-2 border-[var(--lingo-border)] bg-white px-3 py-2\", className)}\n      {...props}\n    >\n      {Array.from({ length: safeTotal }).map((_, index) => {\n        const active = index < safeCurrent\n        return (\n          <Heart\n            key={index}\n            aria-hidden=\"true\"\n            className={cn(\n              compact ? \"size-4\" : \"size-5\",\n              active ? \"fill-[var(--lingo-red)] text-[var(--lingo-red)]\" : \"fill-[var(--lingo-border)] text-[var(--lingo-border)]\"\n            )}\n          />\n        )\n      })}\n      <span className=\"sr-only\">{safeCurrent} hearts left</span>\n    </div>\n  )\n}\n\nexport { LingoHearts }\n"
+    }
+  ],
+  "cssVars": {
+    "theme": {
+      "font-sans": "Nunito, Inter, ui-sans-serif, system-ui, sans-serif"
+    },
+    "light": {
+      "lingo-green": "oklch(0.73 0.20 142)",
+      "lingo-green-shadow": "oklch(0.55 0.17 142)",
+      "lingo-blue": "oklch(0.70 0.16 235)",
+      "lingo-blue-shadow": "oklch(0.54 0.14 235)",
+      "lingo-yellow": "oklch(0.87 0.17 88)",
+      "lingo-orange": "oklch(0.76 0.18 55)",
+      "lingo-red": "oklch(0.66 0.21 27)",
+      "lingo-purple": "oklch(0.65 0.18 300)",
+      "lingo-mint": "oklch(0.92 0.08 160)",
+      "lingo-ink": "oklch(0.25 0.03 250)",
+      "lingo-muted": "oklch(0.66 0.03 250)",
+      "lingo-surface": "oklch(1 0 0)",
+      "lingo-soft": "oklch(0.97 0.02 150)",
+      "lingo-border": "oklch(0.89 0.02 250)"
+    },
+    "dark": {
+      "lingo-green": "oklch(0.76 0.18 142)",
+      "lingo-green-shadow": "oklch(0.58 0.15 142)",
+      "lingo-blue": "oklch(0.74 0.14 235)",
+      "lingo-blue-shadow": "oklch(0.58 0.12 235)",
+      "lingo-yellow": "oklch(0.86 0.14 88)",
+      "lingo-orange": "oklch(0.76 0.16 55)",
+      "lingo-red": "oklch(0.70 0.18 27)",
+      "lingo-purple": "oklch(0.70 0.16 300)",
+      "lingo-mint": "oklch(0.30 0.06 160)",
+      "lingo-ink": "oklch(0.96 0.01 250)",
+      "lingo-muted": "oklch(0.75 0.02 250)",
+      "lingo-surface": "oklch(0.20 0.02 250)",
+      "lingo-soft": "oklch(0.26 0.03 250)",
+      "lingo-border": "oklch(0.36 0.03 250)"
+    }
+  }
+}

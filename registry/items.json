@@ -1,0 +1,141 @@
+{
+  "lingo-button": {
+    "title": "Lingo Button",
+    "description": "A raised, tactile button for gamified learning interfaces.",
+    "type": "registry:ui",
+    "dependencies": [
+      "@radix-ui/react-slot",
+      "class-variance-authority"
+    ],
+    "files": [
+      "src/components/ui/lingo-button.tsx"
+    ]
+  },
+  "lingo-card": {
+    "title": "Lingo Card",
+    "description": "Rounded, soft card primitives with playful elevation.",
+    "type": "registry:ui",
+    "dependencies": [
+      "class-variance-authority"
+    ],
+    "files": [
+      "src/components/ui/lingo-card.tsx"
+    ]
+  },
+  "lingo-progress": {
+    "title": "Lingo Progress",
+    "description": "XP and quest progress bars with optional segments.",
+    "type": "registry:ui",
+    "dependencies": [],
+    "files": [
+      "src/components/ui/lingo-progress.tsx"
+    ]
+  },
+  "lingo-hearts": {
+    "title": "Lingo Hearts",
+    "description": "Mistake/life indicator for learning flows.",
+    "type": "registry:ui",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "files": [
+      "src/components/ui/lingo-hearts.tsx"
+    ]
+  },
+  "lingo-streak": {
+    "title": "Lingo Streak",
+    "description": "Daily streak badge with optional freeze state.",
+    "type": "registry:ui",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "files": [
+      "src/components/ui/lingo-streak.tsx"
+    ]
+  },
+  "lingo-quest-card": {
+    "title": "Lingo Quest Card",
+    "description": "Quest card with progress, reward, and CTA.",
+    "type": "registry:block",
+    "dependencies": [
+      "lucide-react",
+      "@radix-ui/react-slot",
+      "class-variance-authority"
+    ],
+    "files": [
+      "src/components/ui/lingo-quest-card.tsx",
+      "src/components/ui/lingo-button.tsx",
+      "src/components/ui/lingo-card.tsx",
+      "src/components/ui/lingo-progress.tsx"
+    ]
+  },
+  "lingo-lesson-path": {
+    "title": "Lingo Lesson Path",
+    "description": "Mobile-first zig-zag lesson path with locked, current, and done states.",
+    "type": "registry:block",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "files": [
+      "src/components/ui/lingo-lesson-path.tsx"
+    ]
+  },
+  "lingo-reward-dialog": {
+    "title": "Lingo Reward Dialog",
+    "description": "Reward reveal dialog for XP, badges, and quest completion.",
+    "type": "registry:block",
+    "dependencies": [
+      "lucide-react",
+      "@radix-ui/react-slot",
+      "class-variance-authority"
+    ],
+    "files": [
+      "src/components/ui/lingo-reward-dialog.tsx",
+      "src/components/ui/lingo-button.tsx"
+    ]
+  },
+  "lingo-leaderboard": {
+    "title": "Lingo Leaderboard",
+    "description": "Small cohort XP leaderboard.",
+    "type": "registry:block",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "files": [
+      "src/components/ui/lingo-leaderboard.tsx"
+    ]
+  },
+  "lingo-character-bubble": {
+    "title": "Lingo Character Bubble",
+    "description": "Friendly coaching speech bubble for learning apps.",
+    "type": "registry:ui",
+    "dependencies": [
+      "lucide-react"
+    ],
+    "files": [
+      "src/components/ui/lingo-character-bubble.tsx"
+    ]
+  },
+  "lingo-all": {
+    "title": "LingoKit All Components",
+    "description": "Install all LingoKit playful learning UI components.",
+    "type": "registry:block",
+    "dependencies": [
+      "@radix-ui/react-slot",
+      "class-variance-authority",
+      "lucide-react"
+    ],
+    "files": [
+      "src/components/ui/lingo-button.tsx",
+      "src/components/ui/lingo-card.tsx",
+      "src/components/ui/lingo-progress.tsx",
+      "src/components/ui/lingo-hearts.tsx",
+      "src/components/ui/lingo-streak.tsx",
+      "src/components/ui/lingo-quest-card.tsx",
+      "src/components/ui/lingo-lesson-path.tsx",
+      "src/components/ui/lingo-reward-dialog.tsx",
+      "src/components/ui/lingo-leaderboard.tsx",
+      "src/components/ui/lingo-character-bubble.tsx"
+    ]
+  }
+}

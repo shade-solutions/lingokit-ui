@@ -1,0 +1,55 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lingo-card",
+  "type": "registry:ui",
+  "title": "Lingo Card",
+  "description": "Rounded, soft card primitives with playful elevation.",
+  "dependencies": [
+    "class-variance-authority"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/lingo-card.tsx",
+      "type": "registry:ui",
+      "target": "@ui/lingo-card.tsx",
+      "content": "import * as React from \"react\"\nimport { cva, type VariantProps } from \"class-variance-authority\"\n\nimport { cn } from \"@/lib/utils\"\n\nconst lingoCardVariants = cva(\"rounded-3xl border-2 bg-[var(--lingo-surface)] text-[var(--lingo-ink)]\", {\n  variants: {\n    variant: {\n      raised: \"border-[var(--lingo-border)] border-b-4 shadow-sm\",\n      soft: \"border-transparent bg-[var(--lingo-soft)]\",\n      success: \"border-[color-mix(in_oklch,var(--lingo-green),black_10%)] bg-[color-mix(in_oklch,var(--lingo-green),white_88%)]\",\n      info: \"border-[color-mix(in_oklch,var(--lingo-blue),black_10%)] bg-[color-mix(in_oklch,var(--lingo-blue),white_88%)]\",\n      warning: \"border-[color-mix(in_oklch,var(--lingo-yellow),black_14%)] bg-[color-mix(in_oklch,var(--lingo-yellow),white_72%)]\"\n    },\n    padding: {\n      none: \"p-0\",\n      sm: \"p-4\",\n      md: \"p-5\",\n      lg: \"p-6\"\n    }\n  },\n  defaultVariants: {\n    variant: \"raised\",\n    padding: \"md\"\n  }\n})\n\ninterface LingoCardProps extends React.HTMLAttributes<HTMLDivElement>, VariantProps<typeof lingoCardVariants> {}\n\nfunction LingoCard({ className, variant, padding, ...props }: LingoCardProps) {\n  return <div className={cn(lingoCardVariants({ variant, padding, className }))} {...props} />\n}\n\nfunction LingoCardHeader({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {\n  return <div className={cn(\"mb-4 flex items-start justify-between gap-4\", className)} {...props} />\n}\n\nfunction LingoCardTitle({ className, ...props }: React.HTMLAttributes<HTMLHeadingElement>) {\n  return <h3 className={cn(\"text-xl font-black leading-tight tracking-tight text-[var(--lingo-ink)]\", className)} {...props} />\n}\n\nfunction LingoCardDescription({ className, ...props }: React.HTMLAttributes<HTMLParagraphElement>) {\n  return <p className={cn(\"mt-1 text-sm font-semibold leading-relaxed text-[var(--lingo-muted)]\", className)} {...props} />\n}\n\nfunction LingoCardContent({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {\n  return <div className={cn(\"space-y-4\", className)} {...props} />\n}\n\nfunction LingoCardFooter({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {\n  return <div className={cn(\"mt-5 flex items-center gap-3\", className)} {...props} />\n}\n\nexport {\n  LingoCard,\n  LingoCardHeader,\n  LingoCardTitle,\n  LingoCardDescription,\n  LingoCardContent,\n  LingoCardFooter,\n  lingoCardVariants\n}\n"
+    }
+  ],
+  "cssVars": {
+    "theme": {
+      "font-sans": "Nunito, Inter, ui-sans-serif, system-ui, sans-serif"
+    },
+    "light": {
+      "lingo-green": "oklch(0.73 0.20 142)",
+      "lingo-green-shadow": "oklch(0.55 0.17 142)",
+      "lingo-blue": "oklch(0.70 0.16 235)",
+      "lingo-blue-shadow": "oklch(0.54 0.14 235)",
+      "lingo-yellow": "oklch(0.87 0.17 88)",
+      "lingo-orange": "oklch(0.76 0.18 55)",
+      "lingo-red": "oklch(0.66 0.21 27)",
+      "lingo-purple": "oklch(0.65 0.18 300)",
+      "lingo-mint": "oklch(0.92 0.08 160)",
+      "lingo-ink": "oklch(0.25 0.03 250)",
+      "lingo-muted": "oklch(0.66 0.03 250)",
+      "lingo-surface": "oklch(1 0 0)",
+      "lingo-soft": "oklch(0.97 0.02 150)",
+      "lingo-border": "oklch(0.89 0.02 250)"
+    },
+    "dark": {
+      "lingo-green": "oklch(0.76 0.18 142)",
+      "lingo-green-shadow": "oklch(0.58 0.15 142)",
+      "lingo-blue": "oklch(0.74 0.14 235)",
+      "lingo-blue-shadow": "oklch(0.58 0.12 235)",
+      "lingo-yellow": "oklch(0.86 0.14 88)",
+      "lingo-orange": "oklch(0.76 0.16 55)",
+      "lingo-red": "oklch(0.70 0.18 27)",
+      "lingo-purple": "oklch(0.70 0.16 300)",
+      "lingo-mint": "oklch(0.30 0.06 160)",
+      "lingo-ink": "oklch(0.96 0.01 250)",
+      "lingo-muted": "oklch(0.75 0.02 250)",
+      "lingo-surface": "oklch(0.20 0.02 250)",
+      "lingo-soft": "oklch(0.26 0.03 250)",
+      "lingo-border": "oklch(0.36 0.03 250)"
+    }
+  }
+}

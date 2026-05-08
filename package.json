@@ -1,0 +1,32 @@
+{
+  "name": "lingokit-ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A shadcn-style registry for playful gamified learning UI components.",
+  "homepage": "https://github.com/shade-solutions/lingokit-ui",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shade-solutions/lingokit-ui.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build:registry": "node scripts/build-registry.mjs",
+    "check:registry": "node scripts/check-registry.mjs"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "latest",
+    "class-variance-authority": "latest",
+    "clsx": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tailwind-merge": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest"
+  }
+}

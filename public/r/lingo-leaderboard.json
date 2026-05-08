@@ -1,0 +1,55 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lingo-leaderboard",
+  "type": "registry:block",
+  "title": "Lingo Leaderboard",
+  "description": "Small cohort XP leaderboard.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/lingo-leaderboard.tsx",
+      "type": "registry:ui",
+      "target": "@ui/lingo-leaderboard.tsx",
+      "content": "import * as React from \"react\"\nimport { Crown, Medal } from \"lucide-react\"\n\nimport { cn } from \"@/lib/utils\"\n\nexport interface LingoLeaderboardUser {\n  id: string\n  name: string\n  xp: number\n  avatar?: string\n}\n\nexport interface LingoLeaderboardProps extends React.HTMLAttributes<HTMLDivElement> {\n  users: LingoLeaderboardUser[]\n  currentUserId?: string\n  title?: string\n}\n\nfunction LingoLeaderboard({ users, currentUserId, title = \"Weekly league\", className, ...props }: LingoLeaderboardProps) {\n  const sorted = [...users].sort((a, b) => b.xp - a.xp)\n\n  return (\n    <div className={cn(\"rounded-3xl border-2 border-b-4 border-[var(--lingo-border)] bg-white p-4 text-[var(--lingo-ink)]\", className)} {...props}>\n      <div className=\"mb-3 flex items-center justify-between gap-3\">\n        <h3 className=\"text-lg font-black tracking-tight\">{title}</h3>\n        <span className=\"rounded-full bg-[var(--lingo-soft)] px-3 py-1 text-xs font-black uppercase tracking-wide text-[var(--lingo-muted)]\">XP</span>\n      </div>\n      <div className=\"space-y-2\">\n        {sorted.map((user, index) => {\n          const rank = index + 1\n          const isCurrentUser = user.id === currentUserId\n          return (\n            <div\n              key={user.id}\n              className={cn(\n                \"flex items-center gap-3 rounded-2xl border-2 p-2\",\n                isCurrentUser ? \"border-[var(--lingo-blue-shadow)] bg-[color-mix(in_oklch,var(--lingo-blue),white_90%)]\" : \"border-transparent bg-[var(--lingo-soft)]\"\n              )}\n            >\n              <div className=\"grid size-9 place-items-center rounded-xl bg-white text-sm font-black\">\n                {rank === 1 ? <Crown aria-label=\"Rank 1\" className=\"size-5 fill-[var(--lingo-yellow)] text-[var(--lingo-orange)]\" /> : rank <= 3 ? <Medal aria-label={`Rank ${rank}`} className=\"size-5 text-[var(--lingo-orange)]\" /> : rank}\n              </div>\n              <div className=\"grid size-10 place-items-center overflow-hidden rounded-2xl bg-[var(--lingo-mint)] text-sm font-black uppercase\">\n                {user.avatar ? <img src={user.avatar} alt=\"\" className=\"size-full object-cover\" /> : user.name.slice(0, 1)}\n              </div>\n              <div className=\"min-w-0 flex-1\">\n                <div className=\"truncate text-sm font-black\">{user.name}</div>\n                {isCurrentUser && <div className=\"text-xs font-bold text-[var(--lingo-blue-shadow)]\">You</div>}\n              </div>\n              <div className=\"text-sm font-black\">{user.xp.toLocaleString()}</div>\n            </div>\n          )\n        })}\n      </div>\n    </div>\n  )\n}\n\nexport { LingoLeaderboard }\n"
+    }
+  ],
+  "cssVars": {
+    "theme": {
+      "font-sans": "Nunito, Inter, ui-sans-serif, system-ui, sans-serif"
+    },
+    "light": {
+      "lingo-green": "oklch(0.73 0.20 142)",
+      "lingo-green-shadow": "oklch(0.55 0.17 142)",
+      "lingo-blue": "oklch(0.70 0.16 235)",
+      "lingo-blue-shadow": "oklch(0.54 0.14 235)",
+      "lingo-yellow": "oklch(0.87 0.17 88)",
+      "lingo-orange": "oklch(0.76 0.18 55)",
+      "lingo-red": "oklch(0.66 0.21 27)",
+      "lingo-purple": "oklch(0.65 0.18 300)",
+      "lingo-mint": "oklch(0.92 0.08 160)",
+      "lingo-ink": "oklch(0.25 0.03 250)",
+      "lingo-muted": "oklch(0.66 0.03 250)",
+      "lingo-surface": "oklch(1 0 0)",
+      "lingo-soft": "oklch(0.97 0.02 150)",
+      "lingo-border": "oklch(0.89 0.02 250)"
+    },
+    "dark": {
+      "lingo-green": "oklch(0.76 0.18 142)",
+      "lingo-green-shadow": "oklch(0.58 0.15 142)",
+      "lingo-blue": "oklch(0.74 0.14 235)",
+      "lingo-blue-shadow": "oklch(0.58 0.12 235)",
+      "lingo-yellow": "oklch(0.86 0.14 88)",
+      "lingo-orange": "oklch(0.76 0.16 55)",
+      "lingo-red": "oklch(0.70 0.18 27)",
+      "lingo-purple": "oklch(0.70 0.16 300)",
+      "lingo-mint": "oklch(0.30 0.06 160)",
+      "lingo-ink": "oklch(0.96 0.01 250)",
+      "lingo-muted": "oklch(0.75 0.02 250)",
+      "lingo-surface": "oklch(0.20 0.02 250)",
+      "lingo-soft": "oklch(0.26 0.03 250)",
+      "lingo-border": "oklch(0.36 0.03 250)"
+    }
+  }
+}

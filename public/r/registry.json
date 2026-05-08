@@ -1,0 +1,177 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "lingokit",
+  "homepage": "https://github.com/shade-solutions/lingokit-ui",
+  "items": [
+    {
+      "name": "lingo-button",
+      "type": "registry:ui",
+      "title": "Lingo Button",
+      "description": "A raised, tactile button for gamified learning interfaces.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "public/r/lingo-button.json",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lingo-card",
+      "type": "registry:ui",
+      "title": "Lingo Card",
+      "description": "Rounded, soft card primitives with playful elevation.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "public/r/lingo-card.json",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lingo-progress",
+      "type": "registry:ui",
+      "title": "Lingo Progress",
+      "description": "XP and quest progress bars with optional segments.",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "public/r/lingo-progress.json",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lingo-hearts",
+      "type": "registry:ui",
+      "title": "Lingo Hearts",
+      "description": "Mistake/life indicator for learning flows.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "public/r/lingo-hearts.json",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lingo-streak",
+      "type": "registry:ui",
+      "title": "Lingo Streak",
+      "description": "Daily streak badge with optional freeze state.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "public/r/lingo-streak.json",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lingo-quest-card",
+      "type": "registry:block",
+      "title": "Lingo Quest Card",
+      "description": "Quest card with progress, reward, and CTA.",
+      "dependencies": [
+        "lucide-react",
+        "@radix-ui/react-slot",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "public/r/lingo-quest-card.json",
+          "type": "registry:block"
+        }
+      ]
+    },
+    {
+      "name": "lingo-lesson-path",
+      "type": "registry:block",
+      "title": "Lingo Lesson Path",
+      "description": "Mobile-first zig-zag lesson path with locked, current, and done states.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "public/r/lingo-lesson-path.json",
+          "type": "registry:block"
+        }
+      ]
+    },
+    {
+      "name": "lingo-reward-dialog",
+      "type": "registry:block",
+      "title": "Lingo Reward Dialog",
+      "description": "Reward reveal dialog for XP, badges, and quest completion.",
+      "dependencies": [
+        "lucide-react",
+        "@radix-ui/react-slot",
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "public/r/lingo-reward-dialog.json",
+          "type": "registry:block"
+        }
+      ]
+    },
+    {
+      "name": "lingo-leaderboard",
+      "type": "registry:block",
+      "title": "Lingo Leaderboard",
+      "description": "Small cohort XP leaderboard.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "public/r/lingo-leaderboard.json",
+          "type": "registry:block"
+        }
+      ]
+    },
+    {
+      "name": "lingo-character-bubble",
+      "type": "registry:ui",
+      "title": "Lingo Character Bubble",
+      "description": "Friendly coaching speech bubble for learning apps.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "public/r/lingo-character-bubble.json",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lingo-all",
+      "type": "registry:block",
+      "title": "LingoKit All Components",
+      "description": "Install all LingoKit playful learning UI components.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "public/r/lingo-all.json",
+          "type": "registry:block"
+        }
+      ]
+    }
+  ]
+}
