@@ -44,7 +44,7 @@ function LingoQuestCard({
       <LingoCardContent className="relative">
         <LingoProgress value={value} max={max} helper={`${Math.min(value, max)} / ${max}`} segments={4} />
         <LingoCardFooter className="justify-between">
-          <span className="rounded-full bg-[var(--lingo-soft)] px-3 py-1.5 text-sm font-black text-[var(--lingo-ink)]">{reward}</span>
+          <span className="rounded-full bg-[var(--lingo-surface-subtle)] px-3 py-1.5 text-sm font-black text-[var(--lingo-ink)]">{reward}</span>
           <LingoButton size="sm" variant={completed ? "secondary" : "primary"} onClick={onCtaClick}>
             {completed ? "Claim" : cta}
           </LingoButton>

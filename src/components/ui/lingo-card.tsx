@@ -7,10 +7,10 @@ const lingoCardVariants = cva("rounded-3xl border-2 bg-[var(--lingo-surface)] te
   variants: {
     variant: {
       raised: "border-[var(--lingo-border)] border-b-4 shadow-sm",
-      soft: "border-transparent bg-[var(--lingo-soft)]",
-      success: "border-[color-mix(in_oklch,var(--lingo-green),black_10%)] bg-[color-mix(in_oklch,var(--lingo-green),white_88%)]",
-      info: "border-[color-mix(in_oklch,var(--lingo-blue),black_10%)] bg-[color-mix(in_oklch,var(--lingo-blue),white_88%)]",
-      warning: "border-[color-mix(in_oklch,var(--lingo-yellow),black_14%)] bg-[color-mix(in_oklch,var(--lingo-yellow),white_72%)]"
+      soft: "border-transparent bg-[var(--lingo-surface-subtle)]",
+      success: "border-[var(--lingo-green-shadow)] bg-[var(--lingo-surface-subtle)]",
+      info: "border-[var(--lingo-blue-shadow)] bg-[var(--lingo-surface-subtle)]",
+      warning: "border-[var(--lingo-yellow-shadow)] bg-[var(--lingo-surface-subtle)]"
     },
     padding: {
       none: "p-0",

@@ -11,10 +11,10 @@ const lingoButtonVariants = cva(
       variant: {
         primary: "border-[var(--lingo-green-shadow)] bg-[var(--lingo-green)] text-white hover:brightness-105",
         secondary: "border-[var(--lingo-blue-shadow)] bg-[var(--lingo-blue)] text-white hover:brightness-105",
-        warning: "border-[color-mix(in_oklch,var(--lingo-orange),black_16%)] bg-[var(--lingo-yellow)] text-[var(--lingo-ink)] hover:brightness-105",
-        danger: "border-[color-mix(in_oklch,var(--lingo-red),black_18%)] bg-[var(--lingo-red)] text-white hover:brightness-105",
-        outline: "border-[var(--lingo-border)] bg-white text-[var(--lingo-ink)] hover:bg-[var(--lingo-soft)]",
-        ghost: "border-transparent bg-transparent text-[var(--lingo-ink)] hover:bg-[var(--lingo-soft)] active:border-transparent"
+        warning: "border-[var(--lingo-yellow-shadow)] bg-[var(--lingo-yellow)] text-[var(--lingo-ink)] hover:brightness-105",
+        danger: "border-[var(--lingo-red-shadow)] bg-[var(--lingo-red)] text-white hover:brightness-105",
+        outline: "border-[var(--lingo-border)] bg-white text-[var(--lingo-ink)] hover:bg-[var(--lingo-surface-subtle)]",
+        ghost: "border-transparent bg-transparent text-[var(--lingo-ink)] hover:bg-[var(--lingo-surface-subtle)] active:border-transparent"
       },
       size: {
         sm: "h-9 px-4 text-sm",

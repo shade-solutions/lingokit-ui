@@ -157,6 +157,32 @@
       ]
     },
     {
+      "name": "lingo-input",
+      "type": "registry:ui",
+      "title": "Lingo Input",
+      "description": "Tactile input field with playful focus states.",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "public/r/lingo-input.json",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "lingo-toggle",
+      "type": "registry:ui",
+      "title": "Lingo Toggle",
+      "description": "Friendly switch/toggle component.",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "public/r/lingo-toggle.json",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "lingo-all",
       "type": "registry:block",
       "title": "LingoKit All Components",

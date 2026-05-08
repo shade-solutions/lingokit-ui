@@ -36,7 +36,7 @@ function LingoRewardDialog({
           type="button"
           onClick={onClose}
           aria-label="Close reward dialog"
-          className="absolute right-4 top-4 grid size-9 place-items-center rounded-full text-[var(--lingo-muted)] transition hover:bg-[var(--lingo-soft)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[color-mix(in_oklch,var(--lingo-green),white_65%)]"
+          className="absolute right-4 top-4 grid size-9 place-items-center rounded-full text-[var(--lingo-muted)] transition hover:bg-[var(--lingo-surface-subtle)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[color-mix(in_oklch,var(--lingo-green),white_65%)]"
         >
           <X aria-hidden="true" className="size-5" />
         </button>

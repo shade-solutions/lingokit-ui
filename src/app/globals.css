@@ -1,20 +1,39 @@
 @import "tailwindcss";
 
 :root {
-  --lingo-green: oklch(0.73 0.20 142);
-  --lingo-green-shadow: oklch(0.55 0.17 142);
-  --lingo-blue: oklch(0.70 0.16 235);
-  --lingo-blue-shadow: oklch(0.54 0.14 235);
-  --lingo-yellow: oklch(0.87 0.17 88);
-  --lingo-orange: oklch(0.76 0.18 55);
-  --lingo-red: oklch(0.66 0.21 27);
-  --lingo-purple: oklch(0.65 0.18 300);
-  --lingo-mint: oklch(0.92 0.08 160);
-  --lingo-ink: oklch(0.25 0.03 250);
-  --lingo-muted: oklch(0.66 0.03 250);
-  --lingo-surface: oklch(1 0 0);
-  --lingo-soft: oklch(0.97 0.02 150);
-  --lingo-border: oklch(0.89 0.02 250);
+  /* Core Brand */
+  --lingo-green: #58cc02;
+  --lingo-green-shadow: #46a302;
+  --lingo-mask: #89e219;
+
+  /* Secondary */
+  --lingo-blue: #1cb0f6;
+  --lingo-blue-shadow: #1899d6;
+  --lingo-red: #ff4b4b;
+  --lingo-red-shadow: #e53535;
+  --lingo-yellow: #ffc800;
+  --lingo-yellow-shadow: #e6b400;
+  --lingo-orange: #ff9600;
+  --lingo-orange-shadow: #e68600;
+  --lingo-purple: #ce82ff;
+  --lingo-purple-shadow: #b86ce6;
+  --lingo-humpback: #2b70c9;
+
+  /* Neutrals */
+  --lingo-ink: #4b4b4b;
+  --lingo-muted: #777777;
+  --lingo-placeholder: #afafaf;
+  --lingo-border: #e5e5e5;
+  --lingo-surface-subtle: #f7f7f7;
+  --lingo-surface: #ffffff;
+
+  /* Typography */
+  --font-display: "Nunito", sans-serif;
+  --font-body: "Nunito Sans", "Varela Round", sans-serif;
+
+  /* Spacing & Radius */
+  --lingo-radius-lg: 16px;
+  --lingo-radius-pill: 999px;
 }
 
 @media (prefers-reduced-motion: reduce) {

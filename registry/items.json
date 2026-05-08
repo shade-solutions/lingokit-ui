@@ -116,6 +116,24 @@
       "src/components/ui/lingo-character-bubble.tsx"
     ]
   },
+  "lingo-input": {
+    "title": "Lingo Input",
+    "description": "Tactile input field with playful focus states.",
+    "type": "registry:ui",
+    "dependencies": [],
+    "files": [
+      "src/components/ui/lingo-input.tsx"
+    ]
+  },
+  "lingo-toggle": {
+    "title": "Lingo Toggle",
+    "description": "Friendly switch/toggle component.",
+    "type": "registry:ui",
+    "dependencies": [],
+    "files": [
+      "src/components/ui/lingo-toggle.tsx"
+    ]
+  },
   "lingo-all": {
     "title": "LingoKit All Components",
     "description": "Install all LingoKit playful learning UI components.",
@@ -135,7 +153,9 @@
       "src/components/ui/lingo-lesson-path.tsx",
       "src/components/ui/lingo-reward-dialog.tsx",
       "src/components/ui/lingo-leaderboard.tsx",
-      "src/components/ui/lingo-character-bubble.tsx"
+      "src/components/ui/lingo-character-bubble.tsx",
+      "src/components/ui/lingo-input.tsx",
+      "src/components/ui/lingo-toggle.tsx"
     ]
   }
 }

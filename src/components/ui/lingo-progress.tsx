@@ -46,7 +46,7 @@ function LingoProgress({
             {helper && <div className="text-xs font-bold text-[var(--lingo-muted)]">{helper}</div>}
           </div>
           {showValue && (
-            <div className="rounded-full bg-[var(--lingo-soft)] px-2.5 py-1 text-xs font-black text-[var(--lingo-ink)]">
+            <div className="rounded-full bg-[var(--lingo-surface-subtle)] px-2.5 py-1 text-xs font-black text-[var(--lingo-ink)]">
               {Math.round(percent)}%
             </div>
           )}

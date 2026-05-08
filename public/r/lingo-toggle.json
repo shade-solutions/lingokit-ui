@@ -1,0 +1,60 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lingo-toggle",
+  "type": "registry:ui",
+  "title": "Lingo Toggle",
+  "description": "Friendly switch/toggle component.",
+  "dependencies": [],
+  "files": [
+    {
+      "path": "src/components/ui/lingo-toggle.tsx",
+      "type": "registry:ui",
+      "target": "@ui/lingo-toggle.tsx",
+      "content": "import * as React from \"react\"\nimport { cn } from \"@/lib/utils\"\n\nexport interface LingoToggleProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {\n  pressed?: boolean\n  onPressedChange?: (pressed: boolean) => void\n}\n\nfunction LingoToggle({ pressed, onPressedChange, className, ...props }: LingoToggleProps) {\n  return (\n    <button\n      type=\"button\"\n      role=\"switch\"\n      aria-checked={pressed}\n      onClick={() => onPressedChange?.(!pressed)}\n      className={cn(\n        \"relative inline-flex h-8 w-14 shrink-0 cursor-pointer items-center rounded-full border-2 border-transparent transition-colors focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[color-mix(in_oklch,var(--lingo-blue),transparent_80%)] disabled:cursor-not-allowed disabled:opacity-50\",\n        pressed ? \"bg-[var(--lingo-green)]\" : \"bg-[var(--lingo-border)]\",\n        className\n      )}\n      {...props}\n    >\n      <span\n        className={cn(\n          \"pointer-events-none block h-6 w-6 rounded-full bg-white shadow-lg ring-0 transition-transform duration-200\",\n          pressed ? \"translate-x-6\" : \"translate-x-0\"\n        )}\n      />\n    </button>\n  )\n}\n\nexport { LingoToggle }\n"
+    }
+  ],
+  "cssVars": {
+    "theme": {
+      "font-display": "Nunito, sans-serif",
+      "font-body": "Nunito Sans, Varela Round, sans-serif"
+    },
+    "light": {
+      "lingo-green": "#58cc02",
+      "lingo-green-shadow": "#46a302",
+      "lingo-blue": "#1cb0f6",
+      "lingo-blue-shadow": "#1899d6",
+      "lingo-red": "#ff4b4b",
+      "lingo-red-shadow": "#e53535",
+      "lingo-yellow": "#ffc800",
+      "lingo-yellow-shadow": "#e6b400",
+      "lingo-orange": "#ff9600",
+      "lingo-orange-shadow": "#e68600",
+      "lingo-purple": "#ce82ff",
+      "lingo-purple-shadow": "#b86ce6",
+      "lingo-ink": "#4b4b4b",
+      "lingo-muted": "#777777",
+      "lingo-placeholder": "#afafaf",
+      "lingo-border": "#e5e5e5",
+      "lingo-surface": "#ffffff"
+    },
+    "dark": {
+      "lingo-green": "#76c13b",
+      "lingo-green-shadow": "#5da02a",
+      "lingo-blue": "#45bbf2",
+      "lingo-blue-shadow": "#2b96c9",
+      "lingo-red": "#ff6666",
+      "lingo-red-shadow": "#cc4444",
+      "lingo-yellow": "#ffd933",
+      "lingo-yellow-shadow": "#ccae29",
+      "lingo-orange": "#ffaa33",
+      "lingo-orange-shadow": "#cc8829",
+      "lingo-purple": "#d999ff",
+      "lingo-purple-shadow": "#ad7acc",
+      "lingo-ink": "#f7f7f7",
+      "lingo-muted": "#afafaf",
+      "lingo-placeholder": "#777777",
+      "lingo-border": "#333333",
+      "lingo-surface": "#1a1a1a"
+    }
+  }
+}

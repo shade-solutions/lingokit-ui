@@ -1,0 +1,60 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lingo-input",
+  "type": "registry:ui",
+  "title": "Lingo Input",
+  "description": "Tactile input field with playful focus states.",
+  "dependencies": [],
+  "files": [
+    {
+      "path": "src/components/ui/lingo-input.tsx",
+      "type": "registry:ui",
+      "target": "@ui/lingo-input.tsx",
+      "content": "import * as React from \"react\"\nimport { cn } from \"@/lib/utils\"\n\nexport interface LingoInputProps\n  extends React.InputHTMLAttributes<HTMLInputElement> {}\n\nconst LingoInput = React.forwardRef<HTMLInputElement, LingoInputProps>(\n  ({ className, type, ...props }, ref) => {\n    return (\n      <input\n        type={type}\n        className={cn(\n          \"flex h-12 w-full rounded-2xl border-2 border-[var(--lingo-border)] bg-[var(--lingo-surface)] px-4 py-2 text-base font-semibold ring-offset-[var(--lingo-surface)] file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-[var(--lingo-placeholder)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[color-mix(in_oklch,var(--lingo-blue),transparent_80%)] focus-visible:border-[var(--lingo-blue)] disabled:cursor-not-allowed disabled:opacity-50 transition-all\",\n          className\n        )}\n        ref={ref}\n        {...props}\n      />\n    )\n  }\n)\nLingoInput.displayName = \"LingoInput\"\n\nexport { LingoInput }\n"
+    }
+  ],
+  "cssVars": {
+    "theme": {
+      "font-display": "Nunito, sans-serif",
+      "font-body": "Nunito Sans, Varela Round, sans-serif"
+    },
+    "light": {
+      "lingo-green": "#58cc02",
+      "lingo-green-shadow": "#46a302",
+      "lingo-blue": "#1cb0f6",
+      "lingo-blue-shadow": "#1899d6",
+      "lingo-red": "#ff4b4b",
+      "lingo-red-shadow": "#e53535",
+      "lingo-yellow": "#ffc800",
+      "lingo-yellow-shadow": "#e6b400",
+      "lingo-orange": "#ff9600",
+      "lingo-orange-shadow": "#e68600",
+      "lingo-purple": "#ce82ff",
+      "lingo-purple-shadow": "#b86ce6",
+      "lingo-ink": "#4b4b4b",
+      "lingo-muted": "#777777",
+      "lingo-placeholder": "#afafaf",
+      "lingo-border": "#e5e5e5",
+      "lingo-surface": "#ffffff"
+    },
+    "dark": {
+      "lingo-green": "#76c13b",
+      "lingo-green-shadow": "#5da02a",
+      "lingo-blue": "#45bbf2",
+      "lingo-blue-shadow": "#2b96c9",
+      "lingo-red": "#ff6666",
+      "lingo-red-shadow": "#cc4444",
+      "lingo-yellow": "#ffd933",
+      "lingo-yellow-shadow": "#ccae29",
+      "lingo-orange": "#ffaa33",
+      "lingo-orange-shadow": "#cc8829",
+      "lingo-purple": "#d999ff",
+      "lingo-purple-shadow": "#ad7acc",
+      "lingo-ink": "#f7f7f7",
+      "lingo-muted": "#afafaf",
+      "lingo-placeholder": "#777777",
+      "lingo-border": "#333333",
+      "lingo-surface": "#1a1a1a"
+    }
+  }
+}

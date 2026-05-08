@@ -38,7 +38,7 @@ function LingoLessonPath({ lessons, onLessonClick, className, ...props }: LingoL
               offset,
               isDone && "border-[var(--lingo-green-shadow)]",
               isCurrent && "border-[var(--lingo-blue-shadow)] bg-[color-mix(in_oklch,var(--lingo-blue),white_90%)]",
-              isLocked && "border-[var(--lingo-border)] bg-[var(--lingo-soft)]"
+              isLocked && "border-[var(--lingo-border)] bg-[var(--lingo-surface-subtle)]"
             )}
           >
             <span

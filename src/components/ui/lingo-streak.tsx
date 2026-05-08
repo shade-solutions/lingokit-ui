@@ -14,7 +14,7 @@ function LingoStreak({ days, freezeActive = false, label = "day streak", classNa
     <div
       className={cn(
         "inline-flex items-center gap-3 rounded-3xl border-2 border-b-4 bg-white px-4 py-3 text-[var(--lingo-ink)] shadow-sm",
-        freezeActive ? "border-[var(--lingo-blue-shadow)]" : "border-[color-mix(in_oklch,var(--lingo-orange),black_14%)]",
+        freezeActive ? "border-[var(--lingo-blue-shadow)]" : "border-[var(--lingo-orange-shadow)]",
         className
       )}
       {...props}
